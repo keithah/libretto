@@ -10,7 +10,7 @@ on:
 
 jobs:
   review:
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     # Run if:
     #   - pull_request from the same repo (not a fork), OR
